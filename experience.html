@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience | M. Zaeem Shafqat | Offensive Security</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <style>
+        body {
+            background-color: #020408;
+            color: #e2e8f0;
+        }
+    </style>
+</head>
+
+<body data-theme="dark">
+    <canvas id="bg-canvas"></canvas>
+    <div class="noise-overlay"></div>
+    <div class="digital-grid"></div>
+    <div id="cursor-glow"></div>
+    <div id="cursor-kali"></div>
+    <div id="cursor-snake"></div>
+
+    <!-- Premium Background Layers -->
+    <div id="bg-map">
+        <div class="threat-node" style="top: 30%; left: 20%;"></div>
+        <div class="threat-node" style="top: 45%; left: 55%;"></div>
+        <div class="threat-node" style="top: 25%; left: 80%;"></div>
+        <div class="threat-node" style="top: 60%; left: 35%;"></div>
+        <div class="threat-node" style="top: 70%; left: 75%;"></div>
+    </div>
+
+    <nav>
+        <div class="dot-container">
+            <div class="dot" style="top: 20%; left: 10%; --duration: 8s; --move-x: 50px; --move-y: 10px;"></div>
+            <div class="dot green" style="top: 60%; left: 40%; --duration: 12s; --move-x: -30px; --move-y: 20px;"></div>
+            <div class="dot" style="top: 30%; left: 80%; --duration: 10s; --move-x: 20px; --move-y: -15px;"></div>
+            <div class="dot green" style="top: 70%; left: 90%; --duration: 15s; --move-x: -40px; --move-y: -10px;"></div>
+        </div>
+        <div class="logo"></div>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <div class="nav-links">
+            <a href="/dashboard">DASHBOARD</a>
+            <a href="/about">ABOUT</a>
+            <a href="/skills">SKILLS</a>
+            <a href="/experience" class="active">EXPERIENCE</a>
+            <a href="/projects">PROJECTS</a>
+            <a href="/achievements">ACHIEVEMENTS</a>
+            <a href="/contact">CONTACT</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- EXPERIENCE & LIVE DASHBOARD SECTION -->
+        <section id="experience" class="experience-list" style="padding-top: 70px; min-height: 100vh;">
+            <h2 class="section-title">PROFESSIONAL_EXPERIENCE</h2>
+
+            <!-- LIVE DASHBOARD SECTION -->
+            <div class="dashboard-stats" style="margin-bottom: 2rem;">
+                <div class="panel-grid">
+                    <div class="stat-panel">
+                        <div class="stat-label">🔍 ACTIVE RECON MODE</div>
+                        <div class="stat-value primary">ON</div>
+                        <div class="stat-bar">
+                            <div class="fill" style="width: 100%"></div>
+                        </div>
+                    </div>
+                    <div class="stat-panel">
+                        <div class="stat-label">⚔️ VULNERABILITIES FOUND</div>
+                        <div class="stat-value secondary count-up" data-target="150">0</div>
+                        <div class="stat-bar">
+                            <div class="fill secondary" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="stat-panel">
+                        <div class="stat-label">📡 SECURITY LEVEL</div>
+                        <div class="stat-value alert">HIGH IMPACT</div>
+                        <div class="stat-bar">
+                            <div class="fill alert" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="stat-panel">
+                        <div class="stat-label">🚨 ENGAGEMENT STATUS</div>
+                        <div class="stat-value accent">AVAILABLE</div>
+                        <div class="stat-bar">
+                            <div class="fill accent" style="width: 100%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="exp-timeline">
+                <!-- Self-Hosted Programs -->
+                <div class="exp-card panel-glow active-mission">
+                    <div class="exp-header" style="position: relative; z-index: 2;">
+                        <div class="exp-title">Self-Hosted BBP & VDP</div>
+                        <div class="exp-company">Independent Researcher | Presently Active</div>
+                        <img src="/bbp_logo.png" alt="BBP Logo" class="exp-bg-logo">
+                    </div>
+                    <div class="exp-body" style="position: relative; z-index: 2;">
+                        <p>Actively securing high-impact enterprise infrastructures through self-hosted and private bounty programs.</p>
+                        <div class="rewards-tags">
+                            <span class="reward-tag">Monetary Rewards ($$$)</span>
+                            <span class="reward-tag">Appreciation Letters</span>
+                            <span class="reward-tag">Premium Subscriptions</span>
+                            <span class="reward-tag">Global Swags</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Eiferone -->
+                <div class="exp-card panel-glow">
+                    <div class="exp-header" style="position: relative; z-index: 2;">
+                        <div class="exp-title">Eiferone – Web Application Pentester (Hybrid)</div>
+                        <div class="exp-company">Sep 2025 – Oct 2025</div>
+                        <img src="/eiferone_logo.png" alt="Eiferone Logo" class="exp-bg-logo">
+                    </div>
+                    <div class="exp-body" style="position: relative; z-index: 2;">
+                        <p>Identified critical web vulnerabilities in multiple projects including <strong>IDOR, SQL Injection, CSRF, and Auth Bypass</strong> through manual and automation testing.</p>
+                        <a href="#" target="_blank" class="exp-badge">Certificate_Secured</a>
+                    </div>
+                </div>
+
+                <!-- SecureTackles -->
+                <div class="exp-card panel-glow">
+                    <div class="exp-header" style="position: relative; z-index: 2;">
+                        <div class="exp-title">SecureTackles – Web Application Pentester (Remote)</div>
+                        <div class="exp-company">Jul 2025 – Sep 2025</div>
+                        <img src="/securetackles_final.png" alt="SecureTackles Logo" class="exp-bg-logo">
+                    </div>
+                    <div class="exp-body" style="position: relative; z-index: 2;">
+                        <p>Discovered and responsibly disclosed IDOR, Security Misconfiguration, and CSRF in program-based web applications, and received a Recommendation Letter for impactful reports.</p>
+                        <span class="exp-badge">Recommendation_Letter</span>
+                    </div>
+                </div>
+
+                <!-- DP-World -->
+                <div class="exp-card panel-glow" style="min-height: auto; padding: 1.5rem;">
+                    <div class="exp-header" style="position: relative; z-index: 2; margin-bottom: 0.5rem;">
+                        <div class="exp-title">DP-World – Cybersecurity (On-Site)</div>
+                        <div class="exp-company">Aug 2024 – Sep 2024</div>
+                        <img src="/dp_world_symbol.png" alt="DP World Symbol" class="exp-bg-logo">
+                    </div>
+                    <div class="exp-body" style="position: relative; z-index: 2;">
+                        <p style="margin-bottom: 1rem;">Assisted in vulnerability scanning, exploitation testing, and internal security assessments. Identified a vulnerability in DP World and worked with <strong>Active Directory and Cisco devices</strong>. Also performed data center and server monitoring, while gaining hands-on experience in IT support operations and troubleshooting.</p>
+                        <a href="#" target="_blank" class="exp-badge">Certificate_Secured</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="dot-container">
+            <div class="dot green" style="top: 10%; left: 15%; --duration: 12s; --move-x: 40px; --move-y: 15px;"></div>
+            <div class="dot" style="top: 50%; left: 50%; --duration: 22s; --move-x: -20px; --move-y: 30px;"></div>
+            <div class="dot green" style="top: 80%; left: 85%; --duration: 16s; --move-x: 30px; --move-y: -20px;"></div>
+            <div class="dot" style="top: 30%; left: 70%; --duration: 14s; --move-x: 50px; --move-y: -10px;"></div>
+            <div class="dot green" style="top: 60%; left: 20%; --duration: 18s; --move-x: -40px; --move-y: 20px;"></div>
+        </div>
+        <div class="footer-bottom" style="display: flex; justify-content: space-between; align-items: center; gap: 2rem; padding: 1.5rem 0;">
+            <!-- Left: Spacer -->
+            <div class="footer-group" style="flex: 1;"></div>
+
+            <!-- Center: Copyright -->
+            <div style="flex: 1; text-align: center;">
+                <p style="font-size: 0.7rem; opacity: 0.5; margin: 0;">© 2026 Portfolio. All rights reserved.</p>
+            </div>
+
+            <!-- Right: Links -->
+            <div class="footer-group" style="flex: 1; text-align: right;">
+                <div style="display: flex; gap: 2rem; justify-content: flex-end; align-items: center;">
+                    <!-- Gmail -->
+                    <a href="mailto:zaeemshafqat750@gmail.com" title="Email" style="transition: transform 0.3s ease; display: flex; align-items: center;">
+                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width: 24px; height: 24px; fill: #00ff41; filter: drop-shadow(0 0 5px rgba(0, 255, 65, 0.4));">
+                            <path d="M24 5.457v13.086c0 .99-.825 1.457-1.457 1.457h-1.371V8.686L12 13.714 2.829 8.686v11.314H1.457A1.457 1.457 0 0 1 0 18.543V5.457c0-.99.825-1.457 1.457-1.457H2.86l9.14 5.029 9.14-5.029h1.403c.632 0 1.457.467 1.457 1.457z"/>
+                        </svg>
+                    </a>
+                    <!-- LinkedIn -->
+                    <a href="https://linkedin.com/in/zaeem750" target="_blank" title="LinkedIn" style="transition: transform 0.3s ease; display: flex; align-items: center;">
+                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width: 24px; height: 24px; fill: #00ff41; filter: drop-shadow(0 0 5px rgba(0, 255, 65, 0.4));">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451c.981 0 1.775-.773 1.775-1.729V1.729C24 .774 23.206 0 22.225 0z"/>
+                        </svg>
+                    </a>
+                    <!-- Medium -->
+                    <a href="https://medium.com/@zaeem750" target="_blank" title="Medium" style="transition: transform 0.3s ease; display: flex; align-items: center;">
+                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width: 24px; height: 24px; fill: #00ff41; filter: drop-shadow(0 0 5px rgba(0, 255, 65, 0.4));">
+                            <path d="M2.846 6.887c.03-.273-.051-.548-.225-.758l-2.22-2.678v-.411h6.536l5.127 11.246 4.595-11.246h6.294v.411l-1.895 1.82c-.164.137-.247.348-.216.558v11.899c-.03.21.052.421.216.558l1.854 1.82v.411h-9.083v-.411l1.884-1.84c.18-.174.18-.224.18-.485v-9.986l-5.32 13.522h-.826L4.088 8.653v7.354c-.038.384.085.772.339 1.054l2.457 2.979v.411H0v-.411l2.457-2.979c.254-.282.385-.67.339-1.054V6.887z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>

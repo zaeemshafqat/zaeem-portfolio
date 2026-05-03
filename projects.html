@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Project | M. Zaeem Shafqat</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <meta name="description" content="Personal project and security research by M. Zaeem Shafqat.">
+</head>
+
+<body data-theme="dark">
+    <canvas id="bg-canvas"></canvas>
+    <div class="noise-overlay"></div>
+    <div class="digital-grid"></div>
+    <div id="cursor-glow"></div>
+    <div id="cursor-kali"></div>
+    <div id="cursor-snake"></div>
+
+    <!-- Premium Background Layers -->
+    <div id="bg-map">
+        <div class="threat-node" style="top: 30%; left: 20%;"></div>
+        <div class="threat-node" style="top: 45%; left: 55%;"></div>
+        <div class="threat-node" style="top: 25%; left: 80%;"></div>
+        <div class="threat-node" style="top: 60%; left: 35%;"></div>
+        <div class="threat-node" style="top: 70%; left: 75%;"></div>
+    </div>
+
+    <nav>
+        <div class="dot-container">
+            <div class="dot" style="top: 20%; left: 10%; --duration: 15s; --move-x: 50px; --move-y: 10px;"></div>
+            <div class="dot green" style="top: 60%; left: 40%; --duration: 20s; --move-x: -30px; --move-y: 20px;"></div>
+            <div class="dot" style="top: 30%; left: 80%; --duration: 18s; --move-x: 20px; --move-y: -15px;"></div>
+            <div class="dot green" style="top: 70%; left: 90%; --duration: 25s; --move-x: -40px; --move-y: -10px;">
+            </div>
+        </div>
+        <div class="logo"></div>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <div class="nav-links">
+            <a href="/dashboard">DASHBOARD</a>
+            <a href="/about">ABOUT</a>
+            <a href="/skills">SKILLS</a>
+            <a href="/experience">EXPERIENCE</a>
+            <a href="/projects" class="active">PROJECTS</a>
+            <a href="/achievements">ACHIEVEMENTS</a>
+            <a href="/contact">CONTACT</a>
+        </div>
+    </nav>
+
+    <main>
+        <section id="projects-page">
+            <h2 class="section-title">PERSONAL PROJECT</h2>
+
+            <div class="project-detail panel-glow"
+                style="max-width: 1000px; margin: 0 auto; position: relative; padding: 3rem;">
+                <div class="case-header" style="font-size: 1.5rem; margin-bottom: 2rem;">API PENTESTING FRAMEWORK</div>
+
+                <p style="color: var(--text-secondary); font-size: 1.1rem; line-height: 1.6; margin-bottom: 2.5rem;">
+                    <strong>Final Year Project (FYP)</strong> - A sophisticated desktop security tool engineered for
+                    automated
+                    identification of client-side API vulnerabilities, featuring a modular scanning engine and real-time
+                    visualization.
+                </p>
+
+                <h3
+                    style="color: var(--accent-primary); margin-bottom: 1.5rem; font-family: var(--font-mono); font-size: 1rem;">
+                    [ 01_CORE_IMPLEMENTATIONS ]</h3>
+                <ul
+                    style="color: var(--text-primary); margin-left: 1.5rem; margin-bottom: 3rem; line-height: 1.8; list-style-type: square;">
+                    <li><strong>BAC Engine</strong>: Support for API1 & API5 (BOLA & BAC vulnerabilities).</li>
+                    <li><strong>BOPLA Module</strong>: Advanced authorization logic testing for API3.</li>
+                    <li><strong>Rate Limiting</strong>: Automated threshold testing for API4.</li>
+                    <li><strong>Injection Testing</strong>: Safe, non-destructive payload delivery for various injection
+                        vectors.</li>
+                    <li><strong>Licensing</strong>: Integrated cloud-based license verification system.</li>
+                    <li><strong>E2E Testing</strong>: Full system integration and automated installer delivery.</li>
+                </ul>
+
+                <h3
+                    style="color: var(--accent-primary); margin-bottom: 1.5rem; font-family: var(--font-mono); font-size: 1rem;">
+                    [ 02_TECHNOLOGY_STACK ]</h3>
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-bottom: 3rem;">
+                    <div
+                        style="background: rgba(0, 168, 255, 0.05); padding: 1.5rem; border: 1px solid rgba(0, 168, 255, 0.1);">
+                        <h4 style="color: var(--accent-secondary); margin-bottom: 1rem; font-size: 0.9rem;">DESKTOP</h4>
+                        <ul style="color: var(--text-secondary); font-size: 0.85rem; list-style: none;">
+                            <li>• Electron.js</li>
+                            <li style="font-size: 0.75rem; opacity: 0.7; margin-left: 0.8rem; margin-bottom: 0.5rem;">
+                                (Container + Launcher)</li>
+                            <li>• Node.js v18+</li>
+                        </ul>
+                    </div>
+                    <div
+                        style="background: rgba(0, 168, 255, 0.05); padding: 1.5rem; border: 1px solid rgba(0, 168, 255, 0.1);">
+                        <h4 style="color: var(--accent-secondary); margin-bottom: 1rem; font-size: 0.9rem;">FRONTEND
+                        </h4>
+                        <ul style="color: var(--text-secondary); font-size: 0.85rem; list-style: none;">
+                            <li>• React 18</li>
+                            <li>• Vite</li>
+                            <li>• HTML / CSS / JSX</li>
+                        </ul>
+                    </div>
+                    <div
+                        style="background: rgba(0, 168, 255, 0.05); padding: 1.5rem; border: 1px solid rgba(0, 168, 255, 0.1);">
+                        <h4 style="color: var(--accent-secondary); margin-bottom: 1rem; font-size: 0.9rem;">BACKEND /
+                            SCANNER</h4>
+                        <ul style="color: var(--text-secondary); font-size: 0.85rem; list-style: none;">
+                            <li>• Express.js</li>
+                            <li>• Axios</li>
+                            <li>• pdfkit</li>
+                            <li>• uuid / dayjs</li>
+                            <li>• multer</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3
+                    style="color: var(--accent-primary); margin-bottom: 1.5rem; font-family: var(--font-mono); font-size: 1rem;">
+                    [ 03_SYSTEM_ARCHITECTURE ]</h3>
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-bottom: 1.5rem;">
+                    <div
+                        style="background: rgba(255, 255, 255, 0.02); padding: 1.5rem; border-left: 2px solid var(--accent-secondary);">
+                        <h4 style="color: var(--accent-secondary); margin-bottom: 0.8rem;">1. Desktop Environment</h4>
+                        <ul
+                            style="color: var(--text-secondary); font-size: 0.9rem; margin-left: 1rem; line-height: 1.6;">
+                            <li>Electron Container</li>
+                            <li>Installer Package</li>
+                        </ul>
+                    </div>
+                    <div
+                        style="background: rgba(255, 255, 255, 0.02); padding: 1.5rem; border-left: 2px solid var(--accent-secondary);">
+                        <h4 style="color: var(--accent-secondary); margin-bottom: 0.8rem;">2. Frontend Interface Layer
+                        </h4>
+                        <ul
+                            style="color: var(--text-secondary); font-size: 0.9rem; margin-left: 1rem; line-height: 1.6;">
+                            <li>Configuration pages</li>
+                            <li>Role setup forms</li>
+                            <li>Test runner dashboard</li>
+                            <li>Result visualization</li>
+                        </ul>
+                    </div>
+                    <div
+                        style="background: rgba(255, 255, 255, 0.02); padding: 1.5rem; border-left: 2px solid var(--accent-secondary);">
+                        <h4 style="color: var(--accent-secondary); margin-bottom: 0.8rem;">3. Backend Testing Engine
+                        </h4>
+                        <ul
+                            style="color: var(--text-secondary); font-size: 0.9rem; margin-left: 1rem; line-height: 1.6;">
+                            <li>BAC Engine</li>
+                            <li>BOPLA Module</li>
+                            <li>Injection Module</li>
+                            <li>Auth Manager</li>
+                            <li>Result Aggregator</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div
+                    style="background: rgba(255, 255, 255, 0.02); padding: 1.5rem; border-left: 2px solid var(--accent-secondary); max-width: 800px; margin: 0 auto 3rem auto; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                    <div>
+                        <h4 style="color: var(--accent-secondary); margin-bottom: 0.8rem;">4. Support Modules</h4>
+                        <ul
+                            style="color: var(--text-secondary); font-size: 0.9rem; margin-left: 1rem; line-height: 1.6;">
+                            <li>Licensing Module</li>
+                            <li>PDF Exporter</li>
+                            <li>Postman Parser</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 style="color: var(--accent-secondary); margin-bottom: 0.8rem;">5. External Systems</h4>
+                        <ul
+                            style="color: var(--text-secondary); font-size: 0.9rem; margin-left: 1rem; line-height: 1.6;">
+                            <li>Target API under test</li>
+                            <li>Cloud licensing infrastructure</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3
+                    style="color: var(--accent-primary); margin-bottom: 1.5rem; font-family: var(--font-mono); font-size: 1rem;">
+                    [ 04_INTERFACE_SPECIFICATIONS ]</h3>
+                <div style="overflow-x: auto;">
+                    <table
+                        style="width: 100%; border-collapse: collapse; color: var(--text-primary); text-align: left; background: rgba(0,0,0,0.2);">
+                        <thead>
+                            <tr
+                                style="background: rgba(0, 168, 255, 0.1); border-bottom: 2px solid var(--accent-secondary);">
+                                <th
+                                    style="padding: 1rem; font-family: var(--font-mono); color: var(--accent-secondary); font-size: 0.9rem;">
+                                    Interface</th>
+                                <th
+                                    style="padding: 1rem; font-family: var(--font-mono); color: var(--accent-secondary); font-size: 0.9rem;">
+                                    Description</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.05);">
+                                <td style="padding: 1rem; font-family: var(--font-mono); font-size: 0.9rem;">UI →
+                                    Backend</td>
+                                <td style="padding: 1rem; color: var(--text-secondary); font-size: 0.9rem;">REST calls
+                                    (JSON)</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.05);">
+                                <td style="padding: 1rem; font-family: var(--font-mono); font-size: 0.9rem;">Backend →
+                                    Target API</td>
+                                <td style="padding: 1rem; color: var(--text-secondary); font-size: 0.9rem;">Axios HTTP
+                                    requests</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.05);">
+                                <td style="padding: 1rem; font-family: var(--font-mono); font-size: 0.9rem;">Backend →
+                                    Test API</td>
+                                <td style="padding: 1rem; color: var(--text-secondary); font-size: 0.9rem;">Local
+                                    Express server</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.05);">
+                                <td style="padding: 1rem; font-family: var(--font-mono); font-size: 0.9rem;">Backend →
+                                    Licensing</td>
+                                <td style="padding: 1rem; color: var(--text-secondary); font-size: 0.9rem;">Signed
+                                    License
+                                    via AWS Lamda Fuction</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 1rem; font-family: var(--font-mono); font-size: 0.9rem;">Electron →
+                                    OS</td>
+                                <td style="padding: 1rem; color: var(--text-secondary); font-size: 0.9rem;">File system
+                                    + secure storage</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+
+
+    </main>
+
+    <footer>
+        <div class="dot-container">
+            <div class="dot green" style="top: 10%; left: 15%; --duration: 12s; --move-x: 40px; --move-y: 15px;"></div>
+            <div class="dot" style="top: 50%; left: 50%; --duration: 22s; --move-x: -20px; --move-y: 30px;"></div>
+            <div class="dot green" style="top: 80%; left: 85%; --duration: 16s; --move-x: 30px; --move-y: -20px;"></div>
+        </div>
+        <div class="footer-bottom"
+            style="display: flex; justify-content: space-between; align-items: center; gap: 2rem; padding: 1.5rem 0;">
+            <!-- Left: Spacer -->
+            <div class="footer-group" style="flex: 1;"></div>
+
+            <!-- Center: Copyright -->
+            <div style="flex: 1; text-align: center;">
+                <p style="font-size: 0.7rem; opacity: 0.5; margin: 0;">© 2026 Portfolio. All rights reserved.</p>
+            </div>
+
+            <!-- Right: Links -->
+            <div class="footer-group" style="flex: 1; text-align: right;">
+                <div style="display: flex; gap: 2rem; justify-content: flex-end; align-items: center;">
+                    <!-- Gmail -->
+                    <a href="mailto:zaeemshafqat750@gmail.com" title="Email"
+                        style="transition: transform 0.3s ease; display: flex; align-items: center;">
+                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"
+                            style="width: 24px; height: 24px; fill: #00ff41; filter: drop-shadow(0 0 5px rgba(0, 255, 65, 0.4));">
+                            <path
+                                d="M24 5.457v13.086c0 .99-.825 1.457-1.457 1.457h-1.371V8.686L12 13.714 2.829 8.686v11.314H1.457A1.457 1.457 0 0 1 0 18.543V5.457c0-.99.825-1.457 1.457-1.457H2.86l9.14 5.029 9.14-5.029h1.403c.632 0 1.457.467 1.457 1.457z" />
+                        </svg>
+                    </a>
+                    <!-- LinkedIn -->
+                    <a href="https://linkedin.com/in/zaeem750" target="_blank" title="LinkedIn"
+                        style="transition: transform 0.3s ease; display: flex; align-items: center;">
+                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"
+                            style="width: 24px; height: 24px; fill: #00ff41; filter: drop-shadow(0 0 5px rgba(0, 255, 65, 0.4));">
+                            <path
+                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451c.981 0 1.775-.773 1.775-1.729V1.729C24 .774 23.206 0 22.225 0z" />
+                        </svg>
+                    </a>
+                    <!-- Medium -->
+                    <a href="https://medium.com/@zaeem750" target="_blank" title="Medium"
+                        style="transition: transform 0.3s ease; display: flex; align-items: center;">
+                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"
+                            style="width: 24px; height: 24px; fill: #00ff41; filter: drop-shadow(0 0 5px rgba(0, 255, 65, 0.4));">
+                            <path
+                                d="M2.846 6.887c.03-.273-.051-.548-.225-.758l-2.22-2.678v-.411h6.536l5.127 11.246 4.595-11.246h6.294v.411l-1.895 1.82c-.164.137-.247.348-.216.558v11.899c-.03.21.052.421.216.558l1.854 1.82v.411h-9.083v-.411l1.884-1.84c.18-.174.18-.224.18-.485v-9.986l-5.32 13.522h-.826L4.088 8.653v7.354c-.038.384.085.772.339 1.054l2.457 2.979v.411H0v-.411l2.457-2.979c.254-.282.385-.67.339-1.054V6.887z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

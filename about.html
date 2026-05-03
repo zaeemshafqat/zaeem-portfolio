@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | M. Zaeem Shafqat | Offensive Security</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body data-theme="dark">
+    <canvas id="bg-canvas"></canvas>
+    <div class="noise-overlay"></div>
+    <div class="digital-grid"></div>
+    <div id="cursor-glow"></div>
+    <div id="cursor-kali"></div>
+    <div id="cursor-snake"></div>
+
+    <!-- Premium Background Layers -->
+    <div id="bg-map">
+        <div class="threat-node" style="top: 30%; left: 20%;"></div>
+        <div class="threat-node" style="top: 45%; left: 55%;"></div>
+        <div class="threat-node" style="top: 25%; left: 80%;"></div>
+        <div class="threat-node" style="top: 60%; left: 35%;"></div>
+        <div class="threat-node" style="top: 70%; left: 75%;"></div>
+    </div>
+
+    <nav>
+        <div class="dot-container">
+            <div class="dot" style="top: 20%; left: 10%; --duration: 15s; --move-x: 50px; --move-y: 10px;"></div>
+            <div class="dot green" style="top: 60%; left: 40%; --duration: 20s; --move-x: -30px; --move-y: 20px;"></div>
+            <div class="dot" style="top: 30%; left: 80%; --duration: 18s; --move-x: 20px; --move-y: -15px;"></div>
+            <div class="dot green" style="top: 70%; left: 90%; --duration: 25s; --move-x: -40px; --move-y: -10px;">
+            </div>
+        </div>
+        <div class="logo"></div>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <div class="nav-links">
+            <a href="/dashboard">DASHBOARD</a>
+            <a href="/about" class="active">ABOUT</a>
+            <a href="/skills">SKILLS</a>
+            <a href="/experience">EXPERIENCE</a>
+            <a href="/projects">PROJECTS</a>
+            <a href="/achievements">ACHIEVEMENTS</a>
+            <a href="/contact">CONTACT</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- ABOUT DOSSIER -->
+        <section id="about" class="about-dossier">
+            <h2 class="section-title">PERSONNEL_DOSSIER</h2>
+
+            <div class="dossier-grid">
+                <div class="dossier-text panel-glow">
+                    <h3 class="panel-header">About Me</h3>
+                    <p style="text-align: justify;">I am a dedicated Security Researcher focused on identifying and
+                        solving complex digital challenges. My expertise is Penetration Testing, Vulnerability
+                        Assessment, and Security Research. I am proficient in web application penetration testing,
+                        working diligently to uncover and neutralize security risks before they can be exploited by
+                        malicious actors. My goal is to help organizations strengthen their security posture and achieve
+                        digital resilience.</p>
+
+                    <div style="margin-top: 0.5rem; border-top: 1px solid rgba(0, 168, 255, 0.2); width: 100%;"></div>
+                </div>
+
+                <div class="expertise-panel panel-glow">
+                    <h3 class="panel-header">CORE_EXPERTISE</h3>
+                    <div class="expertise-grid" style="grid-template-columns: 1fr 1fr;">
+                        <div class="expertise-card">
+                            <svg viewBox="0 0 24 24" fill="white" class="exp-icon"
+                                style="width: 40px; height: 40px; margin: 0 auto 1rem; display: block;">
+                                <!-- Laptop Body -->
+                                <path
+                                    d="M20,18c1.1,0,2-0.9,2-2V6c0-1.1-0.9-2-2-2H4C2.9,4,2,4.9,2,6v10c0,1.1,0.9,2,2,2H0v2h24v-2H20z M4,6h16v10H4V6z" />
+                                <!-- Bug inside screen -->
+                                <path
+                                    d="M15.5,12h-1.39c-0.12-0.41-0.34-0.78-0.62-1.09l0.98-0.99l-0.71-0.71l-0.99,0.99c-0.31-0.28-0.68-0.5-1.09-0.62V8.5h-1v1.08c-0.41,0.12-0.78,0.34-1.09,0.62l-0.99-0.99l-0.71,0.71l0.98,0.99C8.89,11.22,8.67,11.59,8.55,12H7.16v1h1.39c0.12,0.41,0.34,0.78,0.62,1.09l-0.98,0.99l0.71,0.71l0.99-0.99c0.31,0.28,0.68,0.5,1.09,0.62v1.08h1v-1.08c0.41-0.12,0.78-0.34,1.09-0.62l0.99,0.99l0.71-0.71l-0.98-0.99c0.28-0.31,0.5-0.68,0.62-1.09h1.39V12z M12.5,13.5c0,0.28-0.22,0.5-0.5,0.5s-0.5-0.22-0.5-0.5v-1.5c0-0.28,0.22-0.5,0.5-0.5s0.5,0.22,0.5,0.5V13.5z" />
+                            </svg>
+                            <h4>Pentesting</h4>
+                            <p>Identifying and exploiting vulnerabilities to secure infrastructure.</p>
+                        </div>
+                        <div class="expertise-card">
+                            <svg viewBox="0 0 24 24" fill="white" class="exp-icon"
+                                style="width: 40px; height: 40px; margin: 0 auto 1rem; display: block;">
+                                <path
+                                    d="M19,7H16.19c-0.45-0.65-1.04-1.2-1.72-1.61L16,3.83L14.59,2.42L12.42,4.59C12.28,4.58,12.14,4.58,12,4.58s-0.28,0-0.42,0.01L9.41,2.42L8,3.83l1.53,1.56C8.85,5.8,8.26,6.35,7.81,7H5V9h2.15C7.05,9.32,7,9.65,7,10v1H5v2h2v1c0,0.35,0.05,0.68,0.15,1H5v2h2.81c0.46,0.65,1.05,1.2,1.73,1.61l-1.54,1.56l1.41,1.41l2.17-2.17c0.14,0.01,0.28,0.01,0.42,0.01s0.28,0,0.42-0.01l2.17,2.17l1.41-1.41l-1.54-1.56c0.68-0.41,1.27-0.96,1.73-1.61H19v-2h-2.15c0.1-0.32,0.15-0.65,0.15-1v-1h2v-2h-2v-1c0-0.35-0.05-0.68-0.15-1H19V7z M15,13c0,1.66-1.34,3-3,3s-3-1.34-3-3v-3c0-1.66,1.34-3,3-3s3,1.34,3,3V13z" />
+                            </svg>
+                            <h4>Bug Bounty Hunting</h4>
+                            <p>Proactive security research and vulnerability disclosure operations.</p>
+                        </div>
+                    </div>
+                    <div style="margin-top: 2rem; border-top: 1px solid rgba(0, 168, 255, 0.2); width: 100%;"></div>
+                </div>
+            </div>
+
+            </div>
+
+        </section>
+
+        <!-- Compact Let's Work Together Section -->
+        <section class="work-together-home panel-glow"
+            style="margin-top: 4rem; padding: 2rem; max-width: 800px; margin-left: auto; margin-right: auto; text-align: center;">
+            <h2 class="section-title" style="font-size: 1.5rem; margin-bottom: 1rem;">Let's Work Together</h2>
+            <p style="color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 0.95rem;">Need help securing your
+                systems? Let's discuss.</p>
+            <a href="/contact" class="ping-btn"
+                style="text-decoration: none; display: inline-block; padding: 0.8rem 1.5rem; font-size: 0.9rem;">Get in
+                Touch</a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="dot-container">
+            <div class="dot green" style="top: 10%; left: 15%; --duration: 12s; --move-x: 40px; --move-y: 15px;"></div>
+            <div class="dot" style="top: 50%; left: 50%; --duration: 22s; --move-x: -20px; --move-y: 30px;"></div>
+            <div class="dot green" style="top: 80%; left: 85%; --duration: 16s; --move-x: 30px; --move-y: -20px;"></div>
+        </div>
+        <div class="footer-bottom"
+            style="display: flex; justify-content: space-between; align-items: center; gap: 2rem; padding: 1.5rem 0;">
+            <!-- Left: Spacer -->
+            <div class="footer-group" style="flex: 1;"></div>
+
+            <!-- Center: Copyright -->
+            <div style="flex: 1; text-align: center;">
+                <p style="font-size: 0.7rem; opacity: 0.5; margin: 0;">© 2026 Portfolio. All rights reserved.</p>
+            </div>
+
+            <!-- Right: Links -->
+            <div class="footer-group" style="flex: 1; text-align: right;">
+                <div style="display: flex; gap: 2rem; justify-content: flex-end; align-items: center;">
+                    <!-- Gmail -->
+                    <a href="mailto:zaeemshafqat750@gmail.com" title="Email"
+                        style="transition: transform 0.3s ease; display: flex; align-items: center;">
+                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"
+                            style="width: 24px; height: 24px; fill: #00ff41; filter: drop-shadow(0 0 5px rgba(0, 255, 65, 0.4));">
+                            <path
+                                d="M24 5.457v13.086c0 .99-.825 1.457-1.457 1.457h-1.371V8.686L12 13.714 2.829 8.686v11.314H1.457A1.457 1.457 0 0 1 0 18.543V5.457c0-.99.825-1.457 1.457-1.457H2.86l9.14 5.029 9.14-5.029h1.403c.632 0 1.457.467 1.457 1.457z" />
+                        </svg>
+                    </a>
+                    <!-- LinkedIn -->
+                    <a href="https://linkedin.com/in/zaeem750" target="_blank" title="LinkedIn"
+                        style="transition: transform 0.3s ease; display: flex; align-items: center;">
+                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"
+                            style="width: 24px; height: 24px; fill: #00ff41; filter: drop-shadow(0 0 5px rgba(0, 255, 65, 0.4));">
+                            <path
+                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451c.981 0 1.775-.773 1.775-1.729V1.729C24 .774 23.206 0 22.225 0z" />
+                        </svg>
+                    </a>
+                    <!-- Medium -->
+                    <a href="https://medium.com/@zaeem750" target="_blank" title="Medium"
+                        style="transition: transform 0.3s ease; display: flex; align-items: center;">
+                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"
+                            style="width: 24px; height: 24px; fill: #00ff41; filter: drop-shadow(0 0 5px rgba(0, 255, 65, 0.4));">
+                            <path
+                                d="M2.846 6.887c.03-.273-.051-.548-.225-.758l-2.22-2.678v-.411h6.536l5.127 11.246 4.595-11.246h6.294v.411l-1.895 1.82c-.164.137-.247.348-.216.558v11.899c-.03.21.052.421.216.558l1.854 1.82v.411h-9.083v-.411l1.884-1.84c.18-.174.18-.224.18-.485v-9.986l-5.32 13.522h-.826L4.088 8.653v7.354c-.038.384.085.772.339 1.054l2.457 2.979v.411H0v-.411l2.457-2.979c.254-.282.385-.67.339-1.054V6.887z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

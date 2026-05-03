@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | M. Zaeem Shafqat | Offensive Security</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body data-theme="dark">
+    <canvas id="bg-canvas"></canvas>
+    <div class="noise-overlay"></div>
+    <div class="digital-grid"></div>
+    <div id="cursor-glow"></div>
+    <div id="cursor-kali"></div>
+    <div id="cursor-snake"></div>
+
+    <!-- Premium Background Layers -->
+    <div id="bg-map">
+        <div class="threat-node" style="top: 30%; left: 20%;"></div>
+        <div class="threat-node" style="top: 45%; left: 55%;"></div>
+        <div class="threat-node" style="top: 25%; left: 80%;"></div>
+        <div class="threat-node" style="top: 60%; left: 35%;"></div>
+        <div class="threat-node" style="top: 70%; left: 75%;"></div>
+    </div>
+
+    <nav>
+        <div class="dot-container">
+            <div class="dot" style="top: 20%; left: 10%; --duration: 15s; --move-x: 50px; --move-y: 10px;"></div>
+            <div class="dot green" style="top: 60%; left: 40%; --duration: 20s; --move-x: -30px; --move-y: 20px;"></div>
+            <div class="dot" style="top: 30%; left: 80%; --duration: 18s; --move-x: 20px; --move-y: -15px;"></div>
+            <div class="dot green" style="top: 70%; left: 90%; --duration: 25s; --move-x: -40px; --move-y: -10px;">
+            </div>
+        </div>
+        <div class="logo"></div>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <div class="nav-links">
+            <a href="/dashboard">DASHBOARD</a>
+            <a href="/about">ABOUT</a>
+            <a href="/skills">SKILLS</a>
+            <a href="/experience">EXPERIENCE</a>
+            <a href="/projects">PROJECTS</a>
+            <a href="/achievements">ACHIEVEMENTS</a>
+            <a href="/contact" class="active">CONTACT</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- CONTACT SYSTEM -->
+        <section id="contact" class="contact-ops" style="width: 90%; max-width: 1400px; margin: 0 auto; padding-bottom: 5rem;">
+            <h2 class="section-title">SEND_SIGNAL</h2>
+            
+            <div style="background: rgba(1, 2, 4, 0.8); border: 1px solid var(--panel-border); padding: 1.5rem 2.5rem; position: relative; margin: 2rem auto 0; max-width: 800px;">
+                <form id="contact-form" class="ops-form">
+                    <!-- FormSubmit Configuration -->
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_subject" value="🚨 NEW SIGNAL DETECTED - Portfolio Contact">
+                    <input type="hidden" name="name" value="Portfolio Signal">
+                    
+                    <div class="form-group" style="margin-bottom: 1rem;">
+                        <label style="font-size: 0.7rem;">NAME</label>
+                        <input type="text" id="op-name" name="Name" placeholder="Identity..." required>
+                    </div>
+                    <div class="form-group" style="margin-bottom: 1rem;">
+                        <label style="font-size: 0.7rem;">EMAIL ADDRESS</label>
+                        <input type="email" id="comms-email" name="Email" placeholder="Email Address..." required>
+                    </div>
+                    <div class="form-group" style="margin-bottom: 1rem;">
+                        <label style="font-size: 0.7rem;">MESSAGE</label>
+                        <textarea id="trans-data" name="Message" placeholder="Message details..." required maxlength="200" style="min-height: 100px; max-height: 400px; resize: vertical;"></textarea>
+                    </div>
+                    <div style="text-align: center;">
+                        <button type="submit" class="ping-btn" style="margin-top: 0.5rem; width: auto; padding: 0.8rem 2.5rem; max-width: 300px;">SEND MESSAGE</button>
+                    </div>
+                    <div id="form-status" class="form-status"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="dot-container">
+            <div class="dot green" style="top: 10%; left: 15%; --duration: 12s; --move-x: 40px; --move-y: 15px;"></div>
+            <div class="dot" style="top: 50%; left: 50%; --duration: 22s; --move-x: -20px; --move-y: 30px;"></div>
+            <div class="dot green" style="top: 80%; left: 85%; --duration: 16s; --move-x: 30px; --move-y: -20px;"></div>
+        </div>
+        <div class="footer-bottom" style="display: flex; justify-content: space-between; align-items: center; gap: 2rem; padding: 1.5rem 0;">
+            <!-- Left: Spacer -->
+            <div class="footer-group" style="flex: 1;"></div>
+
+            <!-- Center: Copyright -->
+            <div style="flex: 1; text-align: center;">
+                <p style="font-size: 0.7rem; opacity: 0.5; margin: 0;">© 2026 Portfolio. All rights reserved.</p>
+            </div>
+
+            <!-- Right: Links -->
+            <div class="footer-group" style="flex: 1; text-align: right;">
+                <div style="display: flex; gap: 2rem; justify-content: flex-end; align-items: center;">
+                    <!-- Gmail -->
+                    <a href="mailto:zaeemshafqat750@gmail.com" title="Email" style="transition: transform 0.3s ease; display: flex; align-items: center;">
+                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width: 24px; height: 24px; fill: #00ff41; filter: drop-shadow(0 0 5px rgba(0, 255, 65, 0.4));">
+                            <path d="M24 5.457v13.086c0 .99-.825 1.457-1.457 1.457h-1.371V8.686L12 13.714 2.829 8.686v11.314H1.457A1.457 1.457 0 0 1 0 18.543V5.457c0-.99.825-1.457 1.457-1.457H2.86l9.14 5.029 9.14-5.029h1.403c.632 0 1.457.467 1.457 1.457z"/>
+                        </svg>
+                    </a>
+                    <!-- LinkedIn -->
+                    <a href="https://linkedin.com/in/zaeem750" target="_blank" title="LinkedIn" style="transition: transform 0.3s ease; display: flex; align-items: center;">
+                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width: 24px; height: 24px; fill: #00ff41; filter: drop-shadow(0 0 5px rgba(0, 255, 65, 0.4));">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451c.981 0 1.775-.773 1.775-1.729V1.729C24 .774 23.206 0 22.225 0z"/>
+                        </svg>
+                    </a>
+                    <!-- Medium -->
+                    <a href="https://medium.com/@zaeem750" target="_blank" title="Medium" style="transition: transform 0.3s ease; display: flex; align-items: center;">
+                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width: 24px; height: 24px; fill: #00ff41; filter: drop-shadow(0 0 5px rgba(0, 255, 65, 0.4));">
+                            <path d="M2.846 6.887c.03-.273-.051-.548-.225-.758l-2.22-2.678v-.411h6.536l5.127 11.246 4.595-11.246h6.294v.411l-1.895 1.82c-.164.137-.247.348-.216.558v11.899c-.03.21.052.421.216.558l1.854 1.82v.411h-9.083v-.411l1.884-1.84c.18-.174.18-.224.18-.485v-9.986l-5.32 13.522h-.826L4.088 8.653v7.354c-.038.384.085.772.339 1.054l2.457 2.979v.411H0v-.411l2.457-2.979c.254-.282.385-.67.339-1.054V6.887z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const contactForm = document.getElementById('contact-form');
+            const opName = document.getElementById('op-name');
+            const commsEmail = document.getElementById('comms-email');
+            const transData = document.getElementById('trans-data');
+            const statusDiv = document.getElementById('form-status');
+
+            // Regex to block < > / ;
+            const dangerousCharsRegex = /[<>\/;]/g;
+
+            // Real-time Input Sanitization
+            const sanitizeInput = (e) => {
+                if (dangerousCharsRegex.test(e.target.value)) {
+                    // Instantly remove the dangerous characters as user types
+                    e.target.value = e.target.value.replace(dangerousCharsRegex, '');
+
+                    // Show a quick visual warning
+                    e.target.style.border = '1px solid #ff4757';
+                    statusDiv.style.display = 'block';
+                    statusDiv.style.color = '#ff4757';
+                    statusDiv.textContent = "[!] BLOCKED: HTML tags or scripts are strictly prohibited.";
+
+                    // Clear the warning after a short delay
+                    setTimeout(() => {
+                        e.target.style.border = '1px solid rgba(255, 255, 255, 0.1)';
+                        statusDiv.style.display = 'none';
+                    }, 2500);
+                }
+            };
+
+            // Attach input event listeners to restrict typing in real-time
+            if (opName) opName.addEventListener('input', sanitizeInput);
+            if (transData) transData.addEventListener('input', sanitizeInput);
+
+            if (contactForm) {
+                contactForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+
+                    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+                    statusDiv.style.display = 'block';
+                    statusDiv.style.color = '#ff4757';
+
+                    // Email Format Validation
+                    if (!emailRegex.test(commsEmail.value)) {
+                        statusDiv.textContent = "[!] ERROR: INVALID COMMS_CHANNEL FORMAT.";
+                        return;
+                    }
+
+                    // Success State
+                    statusDiv.style.color = '#2ed573';
+                    statusDiv.textContent = "[+] TRANSMISSION INITIATED SUCCESSFULLY.";
+
+                    contactForm.reset();
+
+                    setTimeout(() => {
+                        statusDiv.style.display = 'none';
+                    }, 4000);
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

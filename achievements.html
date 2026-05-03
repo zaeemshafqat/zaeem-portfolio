@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achievements | M. Zaeem Shafqat | Offensive Security</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <meta name="description" content="Achievements and Hall of Fame recognition for M. Zaeem Shafqat.">
+</head>
+
+<body data-theme="dark">
+    <canvas id="bg-canvas"></canvas>
+    <div class="noise-overlay"></div>
+    <div class="digital-grid"></div>
+    <div id="cursor-glow"></div>
+    <div id="cursor-kali"></div>
+    <div id="cursor-snake"></div>
+
+    <!-- Premium Background Layers -->
+    <div id="bg-map">
+        <div class="threat-node" style="top: 30%; left: 20%;"></div>
+        <div class="threat-node" style="top: 45%; left: 55%;"></div>
+        <div class="threat-node" style="top: 25%; left: 80%;"></div>
+        <div class="threat-node" style="top: 60%; left: 35%;"></div>
+        <div class="threat-node" style="top: 70%; left: 75%;"></div>
+    </div>
+
+    <nav>
+        <div class="dot-container">
+            <div class="dot" style="top: 20%; left: 10%; --duration: 15s; --move-x: 50px; --move-y: 10px;"></div>
+            <div class="dot green" style="top: 60%; left: 40%; --duration: 20s; --move-x: -30px; --move-y: 20px;"></div>
+            <div class="dot" style="top: 30%; left: 80%; --duration: 18s; --move-x: 20px; --move-y: -15px;"></div>
+            <div class="dot green" style="top: 70%; left: 90%; --duration: 25s; --move-x: -40px; --move-y: -10px;">
+            </div>
+        </div>
+        <div class="logo"></div>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <div class="nav-links">
+            <a href="/dashboard">DASHBOARD</a>
+            <a href="/about">ABOUT</a>
+            <a href="/skills">SKILLS</a>
+            <a href="/experience">EXPERIENCE</a>
+            <a href="/projects">PROJECTS</a>
+            <a href="/achievements" class="active">ACHIEVEMENTS</a>
+            <a href="/contact">CONTACT</a>
+        </div>
+    </nav>
+
+    <main>
+        <section id="achievements-page">
+            <h2 class="section-title">ACHIEVEMENTS & REWARDS</h2>
+            <p
+                style="color: var(--text-secondary); max-width: 800px; margin-bottom: 3rem; line-height: 1.6; font-size: 1.1rem;">
+                Recognition and acknowledgments from various organizations for identifying and responsibly disclosing
+                security vulnerabilities.
+            </p>
+
+            <div class="achievements-grid">
+
+                <!-- ACT Gov -->
+                <div class="achievement-card">
+                    <div class="achievement-icon">🏛️</div>
+                    <div class="achievement-details">
+                        <div class="achievement-title">Hall Of Fame from ACT Gov</div>
+                        <div class="achievement-vuln">Account Takeover</div>
+                        <a href="https://www.act.gov.au/directorates-and-agencies/digital-canberra/digital-data-and-technology-solutions/report-a-system-security-vulnerability#People-who-have-disclosed-vulnerabilities"
+                            target="_blank" class="achievement-link">Verify ↗</a>
+                    </div>
+                </div>
+
+                <!-- Radboud University -->
+                <div class="achievement-card">
+                    <div class="achievement-icon">🏛️</div>
+                    <div class="achievement-details">
+                        <div class="achievement-title">Hall of Fame from Radboud University</div>
+                        <div class="achievement-vuln">Information Disclosure</div>
+                        <a href="https://www.ru.nl/en/about-us/policies-and-regulations/privacy-and-security/report-vulnerability"
+                            target="_blank" class="achievement-link">Verify ↗</a>
+                    </div>
+                </div>
+
+                <!-- publiq -->
+                <div class="achievement-card">
+                    <div class="achievement-icon">🏢</div>
+                    <div class="achievement-details">
+                        <div class="achievement-title">Hall of Fame from publiq</div>
+                        <div class="achievement-vuln">Broken Authentication</div>
+                        <a href="https://www.publiq.be/nl/projecten/publiq-platform/hall-of-fame" target="_blank"
+                            class="achievement-link">Verify ↗</a>
+                    </div>
+                </div>
+
+                <!-- Foxit -->
+                <div class="achievement-card">
+                    <div class="achievement-icon">🦊</div>
+                    <div class="achievement-details">
+                        <div class="achievement-title">Premium Subscription from Foxit</div>
+                        <div class="achievement-vuln">Open Redirect</div>
+                    </div>
+                </div>
+
+                <!-- Marburg University -->
+                <div class="achievement-card">
+                    <div class="achievement-icon">📜</div>
+                    <div class="achievement-details">
+                        <div class="achievement-title">Appreciation Letter from Marburg University</div>
+                        <div class="achievement-vuln">HTML Injection</div>
+                    </div>
+                </div>
+
+                <!-- Kahf Swag -->
+                <div class="achievement-card">
+                    <div class="achievement-icon">🎁</div>
+                    <div class="achievement-details">
+                        <div class="achievement-title">Appreciation Letter with Branded Swag from Kahf</div>
+                        <div class="achievement-vuln">Multiple Vulnerabilities</div>
+                    </div>
+                </div>
+
+                <!-- Bounties -->
+                <div class="achievement-card"
+                    style="grid-column: 1 / -1; max-width: 450px; margin: 0 auto; width: 100%;">
+                    <div class="achievement-icon">💰</div>
+                    <div class="achievement-details">
+                        <div class="achievement-title">Bounties €€€ from Multiple BBP Programs</div>
+                        <div class="achievement-vuln">Critical & High Severity Findings</div>
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+
+
+
+    </main>
+
+    <footer>
+        <div class="dot-container">
+            <div class="dot green" style="top: 10%; left: 15%; --duration: 12s; --move-x: 40px; --move-y: 15px;"></div>
+            <div class="dot" style="top: 50%; left: 50%; --duration: 22s; --move-x: -20px; --move-y: 30px;"></div>
+            <div class="dot green" style="top: 80%; left: 85%; --duration: 16s; --move-x: 30px; --move-y: -20px;"></div>
+        </div>
+        <div class="footer-bottom" style="display: flex; justify-content: space-between; align-items: center; gap: 2rem; padding: 1.5rem 0;">
+            <!-- Left: Spacer -->
+            <div class="footer-group" style="flex: 1;"></div>
+
+            <!-- Center: Copyright -->
+            <div style="flex: 1; text-align: center;">
+                <p style="font-size: 0.7rem; opacity: 0.5; margin: 0;">© 2026 Portfolio. All rights reserved.</p>
+            </div>
+
+            <!-- Right: Links -->
+            <div class="footer-group" style="flex: 1; text-align: right;">
+                <div style="display: flex; gap: 2rem; justify-content: flex-end; align-items: center;">
+                    <!-- Gmail -->
+                    <a href="mailto:zaeemshafqat750@gmail.com" title="Email" style="transition: transform 0.3s ease; display: flex; align-items: center;">
+                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width: 24px; height: 24px; fill: #00ff41; filter: drop-shadow(0 0 5px rgba(0, 255, 65, 0.4));">
+                            <path d="M24 5.457v13.086c0 .99-.825 1.457-1.457 1.457h-1.371V8.686L12 13.714 2.829 8.686v11.314H1.457A1.457 1.457 0 0 1 0 18.543V5.457c0-.99.825-1.457 1.457-1.457H2.86l9.14 5.029 9.14-5.029h1.403c.632 0 1.457.467 1.457 1.457z"/>
+                        </svg>
+                    </a>
+                    <!-- LinkedIn -->
+                    <a href="https://linkedin.com/in/zaeem750" target="_blank" title="LinkedIn" style="transition: transform 0.3s ease; display: flex; align-items: center;">
+                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width: 24px; height: 24px; fill: #00ff41; filter: drop-shadow(0 0 5px rgba(0, 255, 65, 0.4));">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451c.981 0 1.775-.773 1.775-1.729V1.729C24 .774 23.206 0 22.225 0z"/>
+                        </svg>
+                    </a>
+                    <!-- Medium -->
+                    <a href="https://medium.com/@zaeem750" target="_blank" title="Medium" style="transition: transform 0.3s ease; display: flex; align-items: center;">
+                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width: 24px; height: 24px; fill: #00ff41; filter: drop-shadow(0 0 5px rgba(0, 255, 65, 0.4));">
+                            <path d="M2.846 6.887c.03-.273-.051-.548-.225-.758l-2.22-2.678v-.411h6.536l5.127 11.246 4.595-11.246h6.294v.411l-1.895 1.82c-.164.137-.247.348-.216.558v11.899c-.03.21.052.421.216.558l1.854 1.82v.411h-9.083v-.411l1.884-1.84c.18-.174.18-.224.18-.485v-9.986l-5.32 13.522h-.826L4.088 8.653v7.354c-.038.384.085.772.339 1.054l2.457 2.979v.411H0v-.411l2.457-2.979c.254-.282.385-.67.339-1.054V6.887z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
